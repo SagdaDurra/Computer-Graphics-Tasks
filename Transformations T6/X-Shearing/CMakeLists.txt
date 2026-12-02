@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 3.20)
+
+project(XShearing LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+find_package(glfw3 CONFIG REQUIRED)
+find_package(glad CONFIG REQUIRED)
+find_package(OpenGL REQUIRED)
+
+add_executable(XShearing x_shearing.cpp)
+
+target_link_libraries(XShearing PRIVATE
+    glfw
+    glad::glad
+    OpenGL::GL
+)

@@ -1,0 +1,3 @@
+F:/Projects/Computer Graphics Tasks/Curve Drawing T4/HermiteCurveAlgo/build/CMakeFiles/HermiteCurveAlgo.dir
+F:/Projects/Computer Graphics Tasks/Curve Drawing T4/HermiteCurveAlgo/build/CMakeFiles/edit_cache.dir
+F:/Projects/Computer Graphics Tasks/Curve Drawing T4/HermiteCurveAlgo/build/CMakeFiles/rebuild_cache.dir

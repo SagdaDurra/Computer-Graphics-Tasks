@@ -1,0 +1,3 @@
+F:/Projects/Computer Graphics Tasks/Transformations T6/X-Reflection/build/CMakeFiles/XReflection.dir
+F:/Projects/Computer Graphics Tasks/Transformations T6/X-Reflection/build/CMakeFiles/edit_cache.dir
+F:/Projects/Computer Graphics Tasks/Transformations T6/X-Reflection/build/CMakeFiles/rebuild_cache.dir

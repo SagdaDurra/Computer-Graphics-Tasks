@@ -1,0 +1,3 @@
+F:/Projects/Computer Graphics Tasks/Line Drawing T1/Bersenham ALGO/build/CMakeFiles/bresenham.dir
+F:/Projects/Computer Graphics Tasks/Line Drawing T1/Bersenham ALGO/build/CMakeFiles/edit_cache.dir
+F:/Projects/Computer Graphics Tasks/Line Drawing T1/Bersenham ALGO/build/CMakeFiles/rebuild_cache.dir

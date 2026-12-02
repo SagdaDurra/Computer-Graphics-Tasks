@@ -1,4 +1,3 @@
-
 #include <glad/glad.h>
 #include <GLFW/glfw3.h>
 
@@ -18,7 +17,7 @@ vector<float> DDA(int x1 , int y1 , int x2 , int y2){
     int deltaY = y2 - y1 ;
     
     int Steps ;
-    if(deltaX > deltaY){
+    if(abs(deltaX) > abs(deltaY)){
         Steps = fabs(deltaX) ;
     } else {
         Steps = fabs(deltaY) ;

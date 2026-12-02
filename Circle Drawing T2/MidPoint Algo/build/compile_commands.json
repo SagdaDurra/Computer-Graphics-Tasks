@@ -1,0 +1,8 @@
+[
+{
+  "directory": "F:/Projects/Computer Graphics Tasks/Circle Drawing T2/MidPoint Algo/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_DLL -isystem F:/Downloads/vcpkg-master/vcpkg-master/installed/x64-mingw-dynamic/include -g -std=gnu++17 -o CMakeFiles\\MidPointAlgo.dir\\MidPointAlgo.cpp.obj -c \"F:\\Projects\\Computer Graphics Tasks\\Circle Drawing T2\\MidPoint Algo\\MidPointAlgo.cpp\"",
+  "file": "F:/Projects/Computer Graphics Tasks/Circle Drawing T2/MidPoint Algo/MidPointAlgo.cpp",
+  "output": "F:/Projects/Computer Graphics Tasks/Circle Drawing T2/MidPoint Algo/build/CMakeFiles/MidPointAlgo.dir/MidPointAlgo.cpp.obj"
+}
+]

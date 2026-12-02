@@ -1,0 +1,3 @@
+F:/Projects/Computer Graphics Tasks/Transformations T6/X-Shearing/build/CMakeFiles/XShearing.dir
+F:/Projects/Computer Graphics Tasks/Transformations T6/X-Shearing/build/CMakeFiles/edit_cache.dir
+F:/Projects/Computer Graphics Tasks/Transformations T6/X-Shearing/build/CMakeFiles/rebuild_cache.dir

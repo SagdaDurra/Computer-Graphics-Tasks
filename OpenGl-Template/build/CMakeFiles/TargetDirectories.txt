@@ -1,3 +1,0 @@
-F:/Projects/Computer Graphics Tasks/OpenGl-Template/build/CMakeFiles/app.dir
-F:/Projects/Computer Graphics Tasks/OpenGl-Template/build/CMakeFiles/edit_cache.dir
-F:/Projects/Computer Graphics Tasks/OpenGl-Template/build/CMakeFiles/rebuild_cache.dir

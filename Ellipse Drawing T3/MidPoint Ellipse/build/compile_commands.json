@@ -1,0 +1,8 @@
+[
+{
+  "directory": "F:/Projects/Computer Graphics Tasks/Ellipse Drawing T3/MidPoint Ellipse/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe -DGLFW_DLL -isystem F:/Downloads/vcpkg-master/vcpkg-master/installed/x64-mingw-dynamic/include -g -std=gnu++17 -o CMakeFiles\\MidPointAlgoEllipse.dir\\MidPointAlgoEllipse.cpp.obj -c \"F:\\Projects\\Computer Graphics Tasks\\Ellipse Drawing T3\\MidPoint Ellipse\\MidPointAlgoEllipse.cpp\"",
+  "file": "F:/Projects/Computer Graphics Tasks/Ellipse Drawing T3/MidPoint Ellipse/MidPointAlgoEllipse.cpp",
+  "output": "F:/Projects/Computer Graphics Tasks/Ellipse Drawing T3/MidPoint Ellipse/build/CMakeFiles/MidPointAlgoEllipse.dir/MidPointAlgoEllipse.cpp.obj"
+}
+]

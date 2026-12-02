@@ -1,0 +1,3 @@
+F:/Projects/Computer Graphics Tasks/Transformations T6/Translation/build/CMakeFiles/Translation.dir
+F:/Projects/Computer Graphics Tasks/Transformations T6/Translation/build/CMakeFiles/edit_cache.dir
+F:/Projects/Computer Graphics Tasks/Transformations T6/Translation/build/CMakeFiles/rebuild_cache.dir

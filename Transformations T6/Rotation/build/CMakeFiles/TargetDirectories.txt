@@ -1,0 +1,3 @@
+F:/Projects/Computer Graphics Tasks/Transformations T6/Rotation/build/CMakeFiles/Rotation.dir
+F:/Projects/Computer Graphics Tasks/Transformations T6/Rotation/build/CMakeFiles/edit_cache.dir
+F:/Projects/Computer Graphics Tasks/Transformations T6/Rotation/build/CMakeFiles/rebuild_cache.dir

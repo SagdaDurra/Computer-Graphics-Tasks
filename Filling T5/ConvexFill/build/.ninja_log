@@ -1,0 +1,6 @@
+# ninja log v7
+10	27	8178724421157367	help	29d8b3481edbdde9
+17	782	8178725375190243	build.ninja	c1b3b68f1e6da194
+17	782	8178725375190243	F:/Projects/Computer Graphics Tasks/Filling T5/ConvexFill/build/cmake_install.cmake	c1b3b68f1e6da194
+28	422	8178725375932202	CMakeFiles/ConvexFill.dir/ConvexFill.cpp.obj	e2383eb1f4097e2b
+424	716	8178725379892376	ConvexFill.exe	bcf863b34c2306f4
